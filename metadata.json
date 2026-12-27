@@ -1,0 +1,6 @@
+{
+  "name": "Business Life 2.5D",
+  "description": "Simulação empresarial 2.5D onde você começa com um pequeno escritório e constrói sua própria empresa de desenvolvimento de sistemas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
